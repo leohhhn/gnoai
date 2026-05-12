@@ -195,7 +195,7 @@ Part-time scope: approximately 20 hours/week (~240 hours total).
 Leon Hudak is a Developer Relations Engineer with 4–6 years of experience across Ethereum/EVM, Cosmos, and broader Web3 ecosystems, with a background in technical education and open-source developer tooling. He is proficient in Go and has prior experience designing smart contract libraries and writing technical documentation for developer communities.
 
 GitHub: github.com/leohhhn
-Prior Gno work: [From Zero to Gno.land Hero](https://leohhhn.medium.com/from-zero-to-gno-land-hero-cf2f57d9012d)
+Prior Gno Work: https://github.com/gnolang/gno/issues?q=sort:updated-desc+author:leohhhn
 
 ---
 
