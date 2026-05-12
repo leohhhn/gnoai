@@ -181,12 +181,12 @@ Part-time scope: approximately 20 hours/week (~240 hours total).
 
 | Item                                   | Hours    | Rate  | Total       |
 | -------------------------------------- | -------- | ----- | ----------- |
-| GnoAI package design & implementation  | 80h      | $75/h | $6,000      |
-| Interaction log realm & integration    | 55h      | $75/h | $4,125      |
-| Claude assistant development           | 50h      | $75/h | $3,750      |
-| Eval suite design, execution & report  | 35h      | $75/h | $2,625      |
-| Documentation, spec writing, blog post | 20h      | $75/h | $1,500      |
-| **Total**                              | **240h** |       | **$18,000** |
+| GnoAI package design & implementation  | 80h      | $85/h | $6,800      |
+| Interaction log realm & integration    | 55h      | $85/h | $4,675      |
+| Claude assistant development           | 50h      | $85/h | $4,250      |
+| Eval suite design, execution & report  | 35h      | $85/h | $2,975      |
+| Documentation, spec writing, blog post | 20h      | $85/h | $1,700      |
+| **Total**                              | **240h** |       | **$20,400** |
 
 ---
 
